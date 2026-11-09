@@ -4,17 +4,17 @@ IrisVeil separates **finding facts** from **writing emails**, and puts a determi
 
 ```mermaid
 flowchart LR
-    A[Company URL] --> B[Fetch homepage<br/>+ up to 3 key pages]
-    P[LinkedIn PDF<br/>X Markdown] --> C
-    B --> C[Extract readable text]
-    C --> D[Model: propose facts<br/>with verbatim quotes]
-    D --> E{Quote found in<br/>the source text?}
-    E -- no --> X[Drop the claim]
-    E -- yes --> F[Verified facts]
-    F --> G[Model: draft 3 emails<br/>from verified facts only]
-    G --> H{Rules pass?<br/>no links, no placeholders,<br/>cites real facts}
-    H -- no, once --> G
-    H -- yes --> I[Brief + drafts]
+    A["Company URL"] --> B["Fetch homepage<br/>+ up to 3 key pages"]
+    P["LinkedIn PDF<br/>X Markdown"] --> C
+    B --> C["Extract readable text"]
+    C --> D["Model: propose facts<br/>with verbatim quotes"]
+    D --> E{"Quote found in<br/>the source text?"}
+    E -- "no" --> X["Drop the claim"]
+    E -- "yes" --> F["Verified facts"]
+    F --> G["Model: draft 3 emails<br/>from verified facts only"]
+    G --> H{"Rules pass?<br/>no links, no placeholders,<br/>cites real facts"}
+    H -- "no, once" --> G
+    H -- "yes" --> I["Brief + drafts"]
 ```
 
 ## The five stages
