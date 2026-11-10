@@ -29,6 +29,7 @@ All settings are environment variables, read from `.env` in the working director
 | :--- | :--- | :--- |
 | `FETCH_MAX_PAGES` | `4` | Pages read per run, 1 to 6 |
 | `FETCH_TIMEOUT_SECONDS` | `8` | Per page |
+| `EXTERNAL_SOURCE_CHARS` | `4000` | Characters shared by all opt-in [external sources](External-Sources) in a run, 500 to 12,000; separate from the ~9,000 for the company site |
 | `IRISVEIL_ALLOW_PRIVATE_HOSTS` | `false` | **Tests only.** Turns SSRF protection off |
 
 ## 🖥️ Web server

@@ -8,6 +8,7 @@
 **Features**
 - [👤 Personalize with LinkedIn and X](Personalize-with-LinkedIn-and-X)
 - [🤖 Local AI CLIs](Local-AI-CLIs)
+- [📰 External Sources](External-Sources)
 
 **Run it**
 - [⚙️ Configuration](Configuration)
@@ -16,7 +17,10 @@
 
 **Understand it**
 - [🧩 How It Works](How-It-Works)
+- [🛡️ Claim Verification](Claim-Verification)
 - [🔐 Security and Privacy](Security-and-Privacy)
+- [📖 Glossary](Glossary)
+- [🗒️ Changelog](Changelog)
 
 **Community**
 - [🤝 Contributing and License](Contributing-and-License)

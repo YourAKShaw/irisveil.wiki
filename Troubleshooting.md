@@ -28,6 +28,13 @@ Start by re-running the failing command with `IRISVEIL_DEBUG=1` to see the detai
 | `not enough readable text` | The site renders with JavaScript. Try a specific page such as `/about`, or another company. |
 | `answered with HTTP 403` / `refused the connection` | The site blocks automated requests. Try another page or site. |
 | `IrisVeil could not verify any facts` | The model paraphrased instead of quoting. Run again; if it repeats, try a larger model. |
+| `found quotes on that website but could not confirm they support any claim` | The [claim audit](Claim-Verification) rejected every claim. Run again or try a larger model; `dropped` shows each verdict and reason. |
+| Few facts kept, many `insufficient_evidence` drops | The audit is strict by design and fails closed. Check the reasons; if a supported claim keeps being dropped, report it with the claim and quote. |
+| `External source … was not used: …` | The page failed, wasn't HTML, had no readable text, duplicated another source, or redirected to the company's own site. The run continues without it. |
+| `… was trimmed to its N most relevant characters` | The page exceeded its share of `EXTERNAL_SOURCE_CHARS`; raise it (up to 12,000) if you need more. |
+| `fact(s) were withheld because a third-party source and the company's site disagree` | A [cross-source conflict](Claim-Verification#stage-4-cross-source-conflicts); both facts are in `dropped` with verdict `conflict`. |
+| `Add at most 3 external sources` | Pass `--source` at most three times. |
+| `Unknown option '--source https://…'` | Your shell passed the flag and URL as one argument. Put them as separate words and quote the URL. |
 
 ## Profiles
 

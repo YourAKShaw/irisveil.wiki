@@ -15,6 +15,7 @@ From a clone without `npm link`, replace `irisveil` with `npm run dev --`.
 | `-o, --offer <text>` | What you sell; defaults to `SENDER_OFFER` in `.env` |
 | `--linkedin <file>` | Path to the recipient's LinkedIn PDF (profile → **More** → **Save to PDF**) |
 | `--x <file>` | Path to a Markdown export of the recipient's X profile, made with Grok |
+| `--source <url>` | Opt in to a third-party page (news, press release); repeat up to 3 times. Facts from it are labelled as reported by that site. See [External Sources](External-Sources) |
 | `--out <file>` | Also save the result: `.md` for Markdown, `.json` for JSON |
 | `--json` | Print the full result as JSON instead of the formatted view |
 | `-q, --quiet` | Hide progress messages |
@@ -43,6 +44,9 @@ irisveil linear.app --to "Cristina Cordova" --linkedin ~/Downloads/Profile.pdf
 irisveil linear.app --to "Cristina Cordova" --x ~/Downloads/cjc.md
 irisveil linear.app --to "Cristina Cordova" --linkedin ~/Downloads/Profile.pdf --x ~/Downloads/cjc.md
 
+# With a third-party article you chose (quote URLs with brackets or &)
+irisveil linear.app --source 'https://en.wikipedia.org/wiki/Linear_(software)'
+
 # Without an API key, through Claude Code
 irisveil linear.app --to "Cristina Cordova" --linkedin ~/Downloads/Profile.pdf --x ~/Downloads/cjc.md --claude
 
@@ -66,7 +70,7 @@ In a terminal, IrisVeil shows a colour masthead and an animated loader. It falls
 | Code | Meaning |
 | :---: | :--- |
 | `0` | Success |
-| `1` | The run failed: unreachable site, model error, nothing verifiable |
+| `1` | The run failed: unreachable site, model error, nothing verifiable, or no claim survived the audit |
 | `2` | Usage or configuration error |
 | `130` | Cancelled with Ctrl+C |
 
